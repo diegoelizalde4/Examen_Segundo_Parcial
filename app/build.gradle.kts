@@ -7,6 +7,11 @@ android {
     namespace = "com.example.examen_segundo_parcial"
     compileSdk = 36
 
+    // Bloque añadido para habilitar ViewBinding
+    buildFeatures {
+        viewBinding = true
+    }
+
     defaultConfig {
         applicationId = "com.example.examen_segundo_parcial"
         minSdk = 30

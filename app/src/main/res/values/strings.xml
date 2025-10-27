@@ -1,3 +1,30 @@
 <resources>
     <string name="app_name">Examen_Segundo_Parcial</string>
+
+    <string name="menu_catalogo">Catálogo</string>
+    <string name="menu_video">Video</string>
+    <string name="menu_sensor">Sensor</string>
+
+    <string name="hint_id_bicicleta">ID Bicicleta</string>
+    <string name="hint_marca">Marca</string>
+    <string name="hint_modelo">Modelo</string>
+    <string name="btn_tomar_foto">Tomar Foto</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="hint_buscar_id">ID a buscar</string>
+    <string name="info_bicicleta_no_encontrada">Bicicleta no encontrada</string>
+    <string name="info_bicicleta_guardada">Bicicleta guardada</string>
+
+    <string name="btn_grabar_video">Grabar Video</string>
+    <string name="btn_reproducir_video">Reproducir</string>
+
+    <string name="sensor_proximidad_titulo">Sensor de Proximidad</string>
+    <string name="sensor_cerca">¡Objeto cerca!</string>
+    <string name="sensor_lejos">Objeto lejos</string>
+
+    <string name="notif_channel_name">Canal Sensor</string>
+    <string name="notif_channel_desc">Notificaciones del sensor de proximidad</string>
+    <string name="notif_titulo">¡Alerta de Proximidad!</string>
+    <string name="notif_texto">Un objeto está muy cerca del sensor.</string>
+
 </resources>
